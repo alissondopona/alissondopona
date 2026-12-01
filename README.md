@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Alisson and I'm a PhD candidate in Ecology (UFRN) using Human Ecology approaches to study small-scale fisheries| R · SQL · QGIS |  </p>
+<p align="left">My name is Alisson and I'm a PhD Candidate in Ecology working on small-scale fisheries through theoretical approaches in Human Ecology | R · SQL · QGIS |  </p>
 
 ###
 
