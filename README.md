@@ -10,7 +10,7 @@
 
 ###
 
-<h5 align="left">📊 Interested in Statistical and Ecological Data Modelling, Spatio-temporal Analysis, and Data Visualization. <br>💻 Open Source enthusiast <br> 👨🏻‍💻 Currently learning <a href="https://alissondopona.github.io/sql-studies/">SQL</a> <br> 🏄‍♂️ Surfer <br> 🌱 Vegetarian </h5>
+<h5 align="left">📊 Interested in Statistical and Ecological Data Modelling, Spatio-temporal Analysis, and Data Visualization. <br>💻 Open Source enthusiast <br> 🏄‍♂️ Surfer <br> 🌱 Vegetarian </h5>
 
 ###
 
